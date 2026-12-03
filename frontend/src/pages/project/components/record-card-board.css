@@ -1,0 +1,262 @@
+.record-board {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.record-board__metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 0.55rem;
+}
+
+.record-stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-height: 88px;
+  padding: 0.7rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  background: var(--background);
+  text-align: left;
+  cursor: pointer;
+  outline: none;
+}
+
+.record-stat-card:hover {
+  border-color: color-mix(in oklab, var(--foreground) 18%, var(--line));
+}
+
+.record-stat-card.is-active {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 1px color-mix(in oklab, var(--color-primary) 28%, transparent);
+}
+
+.record-stat-card__head {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.record-stat-card__icon {
+  display: inline-flex;
+  width: 1.55rem;
+  height: 1.55rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.4rem;
+}
+
+.record-stat-card__label {
+  font-size: 0.78rem;
+  color: var(--muted-foreground);
+  font-weight: 500;
+}
+
+.record-stat-card__value {
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.record-stat-card__value.is-primary {
+  color: var(--color-primary);
+}
+
+.record-stat-card.tone-blue .record-stat-card__icon {
+  color: #2563eb;
+  background: color-mix(in oklab, #2563eb 12%, transparent);
+}
+.record-stat-card.tone-orange .record-stat-card__icon {
+  color: #ea580c;
+  background: color-mix(in oklab, #ea580c 12%, transparent);
+}
+.record-stat-card.tone-amber .record-stat-card__icon {
+  color: #d97706;
+  background: color-mix(in oklab, #d97706 14%, transparent);
+}
+.record-stat-card.tone-violet .record-stat-card__icon {
+  color: #7c3aed;
+  background: color-mix(in oklab, #7c3aed 12%, transparent);
+}
+.record-stat-card.tone-green .record-stat-card__icon {
+  color: #16a34a;
+  background: color-mix(in oklab, #16a34a 12%, transparent);
+}
+.record-stat-card.tone-red .record-stat-card__icon {
+  color: #dc2626;
+  background: color-mix(in oklab, #dc2626 12%, transparent);
+}
+
+.record-board__body {
+  display: grid;
+  grid-template-columns: 168px minmax(0, 1fr);
+  gap: 0.75rem;
+  min-height: 280px;
+}
+
+@media (max-width: 900px) {
+  .record-board__body {
+    grid-template-columns: 1fr;
+  }
+
+  .record-board__aside {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+.record-board__aside {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.45rem;
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  background: color-mix(in oklab, var(--muted) 35%, var(--background));
+  align-self: start;
+}
+
+.record-board__nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 0.45rem 0.55rem;
+  border: 0;
+  border-radius: 0.45rem;
+  background: transparent;
+  color: var(--foreground);
+  font-size: 0.82rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+.record-board__nav.is-active {
+  background: color-mix(in oklab, var(--color-primary) 12%, transparent);
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.record-board__nav-count {
+  font-variant-numeric: tabular-nums;
+  color: var(--muted-foreground);
+}
+
+.record-board__nav.is-active .record-board__nav-count {
+  color: var(--color-primary);
+}
+
+.record-board__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 0.65rem;
+  align-content: start;
+}
+
+.record-board__grid.is-loading {
+  opacity: 0.65;
+}
+
+.record-board__empty {
+  grid-column: 1 / -1;
+  padding: 2.5rem 1rem;
+  text-align: center;
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+}
+
+.record-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-height: 132px;
+  padding: 0.7rem 0.75rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 0.7rem;
+  background: var(--background);
+  cursor: pointer;
+}
+
+.record-card:hover {
+  border-color: color-mix(in oklab, var(--foreground) 16%, var(--line));
+  box-shadow: 0 1px 2px color-mix(in oklab, var(--foreground) 6%, transparent);
+}
+
+.record-card__top,
+.record-card__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.record-card__check {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+}
+
+.record-card__code {
+  overflow: hidden;
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.record-card__ops {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.record-card__ops button {
+  border: 0;
+  background: transparent;
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  cursor: pointer;
+}
+
+.record-card__ops button.is-danger {
+  color: #dc2626;
+}
+
+.record-card__more {
+  color: var(--muted-foreground);
+}
+
+.record-card__title {
+  margin: 0;
+  overflow: hidden;
+  font-size: 0.92rem;
+  font-weight: 650;
+  line-height: 1.4;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.record-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.record-card__meta {
+  min-width: 0;
+  overflow: hidden;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+.record-card__foot time {
+  flex-shrink: 0;
+  color: var(--muted-foreground);
+  font-size: 0.72rem;
+}

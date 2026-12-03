@@ -1,0 +1,136 @@
+.app-steps {
+  --steps-accent: var(--color-primary, #1677ff);
+  --steps-accent-soft: color-mix(in srgb, var(--steps-accent) 12%, transparent);
+  --steps-border: var(--line);
+  --steps-surface: var(--background);
+  --steps-text: var(--foreground, rgb(15, 15, 15));
+  --steps-text-secondary: color-mix(in srgb, var(--steps-text) 55%, transparent);
+  --steps-icon-size: 28px;
+  --steps-icon-font-size: 13px;
+  --steps-title-font-size: 14px;
+}
+
+.app-steps--small {
+  --steps-icon-size: 24px;
+  --steps-icon-font-size: 12px;
+  --steps-title-font-size: 13px;
+}
+
+.app-steps {
+  display: flex;
+  align-items: flex-start;
+  width: 100%;
+  margin: 0;
+  padding: 12px 24px 16px;
+  list-style: none;
+  box-sizing: border-box;
+}
+
+.app-steps__item {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+}
+
+.app-steps__item:last-child {
+  flex: none;
+}
+
+.app-steps__trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  min-width: 0;
+  text-align: left;
+}
+
+.app-steps__trigger:disabled {
+  cursor: default;
+}
+
+.app-steps__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--steps-icon-size);
+  height: var(--steps-icon-size);
+  border-radius: 50%;
+  border: 1px solid var(--steps-border);
+  background: var(--steps-surface);
+  color: var(--steps-text-secondary);
+  font-size: var(--steps-icon-font-size);
+  font-weight: 600;
+  flex-shrink: 0;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.app-steps__item.is-process .app-steps__icon {
+  border-color: var(--steps-accent);
+  background: var(--steps-accent);
+  color: #fff;
+}
+
+.app-steps__item.is-finish .app-steps__icon {
+  border-color: var(--steps-accent);
+  background: var(--steps-accent-soft);
+  color: var(--steps-accent);
+}
+
+.app-steps__item.is-error .app-steps__icon {
+  border-color: var(--color-danger, #ef4444);
+  background: color-mix(in srgb, var(--color-danger, #ef4444) 12%, transparent);
+  color: var(--color-danger, #ef4444);
+}
+
+.app-steps__content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.app-steps__title {
+  font-size: var(--steps-title-font-size);
+  color: var(--steps-text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.app-steps__description {
+  font-size: 12px;
+  color: var(--steps-text-secondary);
+  line-height: 1.4;
+}
+
+.app-steps__item.is-process .app-steps__title {
+  color: var(--steps-accent);
+  font-weight: 600;
+}
+
+.app-steps__item.is-finish .app-steps__title,
+.app-steps__item.is-error .app-steps__title {
+  color: var(--steps-text);
+}
+
+.app-steps__tail {
+  flex: 1;
+  height: 1px;
+  margin: 0 12px;
+  background: var(--steps-border);
+  min-width: 24px;
+  align-self: center;
+}
+
+.app-steps__item.is-finish .app-steps__tail {
+  background: var(--steps-accent);
+}
+
+.app-steps__item.is-error .app-steps__tail {
+  background: var(--color-danger, #ef4444);
+}

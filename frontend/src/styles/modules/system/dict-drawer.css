@@ -1,0 +1,30 @@
+.dict-tag-preview {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 120px;
+  padding: 4px 10px;
+  font-size: 12px;
+  line-height: 18px;
+  text-align: center;
+  border: 1px solid transparent;
+  border-radius: 4px;
+}
+
+.dict-tag-preview--default {
+  color: var(--color-foreground, #111827);
+  background: var(--color-muted, #f3f4f6);
+  border-color: var(--color-line, #e5e7eb);
+}
+
+.dict-data-drawer .system-manage-page {
+  min-height: 100%;
+}
+
+.dict-data-drawer .system-manage-page__card {
+  box-shadow: none;
+}
+
+.dict-data-form {
+  max-width: 100%;
+}

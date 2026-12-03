@@ -1,0 +1,332 @@
+
+.wang-html {
+  word-break: break-word;
+  line-height: 1.7;
+  color: color-mix(in oklab, var(--foreground) 94%, transparent);
+}
+
+.wang-html > *:first-child {
+  margin-top: 0;
+}
+
+.wang-html > *:last-child {
+  margin-bottom: 0;
+}
+
+.wang-html p {
+  margin: 0.55rem 0;
+}
+
+.wang-html h1,
+.wang-html h2,
+.wang-html h3,
+.wang-html h4,
+.wang-html h5 {
+  margin: 0.9rem 0 0.55rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--foreground);
+}
+
+.wang-html h1 {
+  font-size: 1.55rem;
+}
+
+.wang-html h2 {
+  font-size: 1.35rem;
+}
+
+.wang-html h3 {
+  font-size: 1.2rem;
+}
+
+.wang-html h4 {
+  font-size: 1.05rem;
+}
+
+.wang-html h5 {
+  font-size: 0.95rem;
+}
+
+.wang-html strong,
+.wang-html b {
+  font-weight: 700;
+}
+
+.wang-html em,
+.wang-html i {
+  font-style: italic;
+}
+
+.wang-html u {
+  text-decoration: underline;
+}
+
+.wang-html s,
+.wang-html del {
+  text-decoration: line-through;
+}
+
+.wang-html a {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.wang-html a:hover {
+  color: #1d4ed8;
+}
+
+.wang-html blockquote {
+  margin: 0.75rem 0;
+  padding: 0.55rem 0.85rem;
+  border-left: 4px solid color-mix(in oklab, var(--primary) 55%, var(--line));
+  background: color-mix(in oklab, var(--muted) 55%, transparent);
+  color: color-mix(in oklab, var(--foreground) 85%, transparent);
+}
+
+.wang-html ul,
+.wang-html ol {
+  margin: 0.55rem 0;
+  padding-left: 1.5rem;
+}
+
+.wang-html ul {
+  list-style: disc;
+}
+
+.wang-html ol {
+  list-style: decimal;
+}
+
+.wang-html li {
+  margin: 0.2rem 0;
+  display: list-item;
+}
+
+.wang-html li > p {
+  margin: 0.15rem 0;
+}
+
+.wang-html hr {
+  margin: 0.9rem 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+.wang-html code {
+  padding: 0.1rem 0.35rem;
+  border-radius: 0.25rem;
+  background: color-mix(in oklab, var(--muted) 70%, transparent);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.9em;
+}
+
+.wang-html pre {
+  margin: 0.75rem 0;
+  padding: 0.75rem 0.9rem;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 0.45rem;
+  background: color-mix(in oklab, var(--muted) 65%, transparent);
+}
+
+.wang-html pre > code,
+.wang-html pre > code.hljs {
+  display: block;
+  padding: 0;
+  color: var(--foreground);
+  background: transparent;
+  white-space: pre;
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+/* 深色主题：覆盖 github 浅色高亮，保证代码正文可读 */
+[data-theme='dark'] .wang-html,
+html.dark .wang-html {
+  color: color-mix(in oklab, var(--foreground) 92%, transparent);
+}
+
+[data-theme='dark'] .wang-html pre,
+html.dark .wang-html pre {
+  background: color-mix(in oklab, #0d1117 82%, var(--background));
+  border-color: color-mix(in oklab, var(--line) 80%, #30363d);
+}
+
+[data-theme='dark'] .wang-html pre > code.hljs,
+html.dark .wang-html pre > code.hljs,
+[data-theme='dark'] .wang-html code.hljs,
+html.dark .wang-html code.hljs {
+  color: #c9d1d9;
+  background: transparent;
+}
+
+[data-theme='dark'] .wang-html .hljs-doctag,
+[data-theme='dark'] .wang-html .hljs-keyword,
+[data-theme='dark'] .wang-html .hljs-meta .hljs-keyword,
+[data-theme='dark'] .wang-html .hljs-template-tag,
+[data-theme='dark'] .wang-html .hljs-template-variable,
+[data-theme='dark'] .wang-html .hljs-type,
+[data-theme='dark'] .wang-html .hljs-variable.language_,
+html.dark .wang-html .hljs-doctag,
+html.dark .wang-html .hljs-keyword,
+html.dark .wang-html .hljs-meta .hljs-keyword,
+html.dark .wang-html .hljs-template-tag,
+html.dark .wang-html .hljs-template-variable,
+html.dark .wang-html .hljs-type,
+html.dark .wang-html .hljs-variable.language_ {
+  color: #ff7b72;
+}
+
+[data-theme='dark'] .wang-html .hljs-title,
+[data-theme='dark'] .wang-html .hljs-title.class_,
+[data-theme='dark'] .wang-html .hljs-title.class_.inherited__,
+[data-theme='dark'] .wang-html .hljs-title.function_,
+html.dark .wang-html .hljs-title,
+html.dark .wang-html .hljs-title.class_,
+html.dark .wang-html .hljs-title.class_.inherited__,
+html.dark .wang-html .hljs-title.function_ {
+  color: #d2a8ff;
+}
+
+[data-theme='dark'] .wang-html .hljs-attr,
+[data-theme='dark'] .wang-html .hljs-attribute,
+[data-theme='dark'] .wang-html .hljs-literal,
+[data-theme='dark'] .wang-html .hljs-meta,
+[data-theme='dark'] .wang-html .hljs-number,
+[data-theme='dark'] .wang-html .hljs-operator,
+[data-theme='dark'] .wang-html .hljs-variable,
+[data-theme='dark'] .wang-html .hljs-selector-attr,
+[data-theme='dark'] .wang-html .hljs-selector-class,
+[data-theme='dark'] .wang-html .hljs-selector-id,
+html.dark .wang-html .hljs-attr,
+html.dark .wang-html .hljs-attribute,
+html.dark .wang-html .hljs-literal,
+html.dark .wang-html .hljs-meta,
+html.dark .wang-html .hljs-number,
+html.dark .wang-html .hljs-operator,
+html.dark .wang-html .hljs-variable,
+html.dark .wang-html .hljs-selector-attr,
+html.dark .wang-html .hljs-selector-class,
+html.dark .wang-html .hljs-selector-id {
+  color: #79c0ff;
+}
+
+[data-theme='dark'] .wang-html .hljs-regexp,
+[data-theme='dark'] .wang-html .hljs-string,
+[data-theme='dark'] .wang-html .hljs-meta .hljs-string,
+html.dark .wang-html .hljs-regexp,
+html.dark .wang-html .hljs-string,
+html.dark .wang-html .hljs-meta .hljs-string {
+  color: #a5d6ff;
+}
+
+[data-theme='dark'] .wang-html .hljs-built_in,
+[data-theme='dark'] .wang-html .hljs-symbol,
+html.dark .wang-html .hljs-built_in,
+html.dark .wang-html .hljs-symbol {
+  color: #ffa657;
+}
+
+[data-theme='dark'] .wang-html .hljs-comment,
+[data-theme='dark'] .wang-html .hljs-code,
+[data-theme='dark'] .wang-html .hljs-formula,
+html.dark .wang-html .hljs-comment,
+html.dark .wang-html .hljs-code,
+html.dark .wang-html .hljs-formula {
+  color: #8b949e;
+}
+
+[data-theme='dark'] .wang-html .hljs-name,
+[data-theme='dark'] .wang-html .hljs-quote,
+[data-theme='dark'] .wang-html .hljs-selector-tag,
+[data-theme='dark'] .wang-html .hljs-selector-pseudo,
+html.dark .wang-html .hljs-name,
+html.dark .wang-html .hljs-quote,
+html.dark .wang-html .hljs-selector-tag,
+html.dark .wang-html .hljs-selector-pseudo {
+  color: #7ee787;
+}
+
+[data-theme='dark'] .wang-html .hljs-subst,
+html.dark .wang-html .hljs-subst {
+  color: #c9d1d9;
+}
+
+[data-theme='dark'] .wang-html a,
+html.dark .wang-html a {
+  color: #69b1ff;
+}
+
+[data-theme='dark'] .wang-html a:hover,
+html.dark .wang-html a:hover {
+  color: #91caff;
+}
+
+[data-theme='dark'] .wang-html blockquote,
+html.dark .wang-html blockquote {
+  color: color-mix(in oklab, var(--foreground) 78%, transparent);
+  background: color-mix(in oklab, var(--muted) 40%, transparent);
+}
+
+[data-theme='dark'] .wang-html code,
+html.dark .wang-html code {
+  background: color-mix(in oklab, var(--muted) 55%, transparent);
+  color: var(--foreground);
+}
+
+.wang-html table {
+  width: 100%;
+  margin: 0.75rem 0;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.wang-html th,
+.wang-html td {
+  border: 1px solid var(--line);
+  padding: 0.4rem 0.55rem;
+  text-align: left;
+  vertical-align: top;
+}
+
+.wang-html th {
+  background: color-mix(in oklab, var(--muted) 60%, transparent);
+  font-weight: 600;
+}
+
+.wang-html img,
+.wang-html video {
+  display: block;
+  max-width: min(100%, 640px);
+  max-height: 420px;
+  margin: 0.55rem 0;
+  border-radius: 0.45rem;
+  object-fit: contain;
+  cursor: zoom-in;
+  background: color-mix(in oklab, var(--muted) 40%, transparent);
+}
+
+.wang-html [data-w-e-type='video'],
+.wang-html .w-e-textarea-video-container {
+  margin: 0.55rem 0;
+}
+
+.wang-html .w-e-textarea-video-container video {
+  max-width: 100%;
+}
+
+.wang-html [style*='text-align:center'],
+.wang-html [style*='text-align: center'] {
+  text-align: center;
+}
+
+.wang-html [style*='text-align:right'],
+.wang-html [style*='text-align: right'] {
+  text-align: right;
+}
+
+.wang-html [style*='text-align:justify'],
+.wang-html [style*='text-align: justify'] {
+  text-align: justify;
+}

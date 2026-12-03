@@ -1,0 +1,10 @@
+@import 'tailwindcss';
+@import './styles/core/variables.css';
+@import './styles/core/theme.css';
+@import './styles/core/animation.css';
+@import './styles/core/components.css';
+@import './styles/core/utility.css';
+@import './styles/core/layout.css';
+@import './styles/core/module-shell-page.css';
+@import './styles/core/code-editor.css';
+@import './styles/core/notification-panel.css';

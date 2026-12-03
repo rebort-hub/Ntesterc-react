@@ -1,0 +1,123 @@
+.model-provider-page {
+  height: 100%;
+}
+
+.page-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.page-header .header-desc {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: var(--description);
+  font-weight: normal;
+}
+
+.page-body {
+  height: calc(100% - 8px);
+  min-height: 480px;
+}
+
+.split-layout {
+  height: 100%;
+  display: flex;
+  border-top: 1px solid var(--line);
+}
+
+.provider-aside {
+  width: 300px;
+  border-right: 1px solid var(--line);
+  background: var(--background);
+  padding: 8px;
+  overflow-y: auto;
+}
+
+.provider-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  margin-bottom: 6px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  color: var(--foreground);
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.provider-item:hover {
+  background: var(--neutral-active);
+}
+
+.provider-item.active {
+  background: color-mix(in oklab, var(--color-primary) 14%, var(--background));
+  border-color: color-mix(in oklab, var(--color-primary) 35%, var(--line));
+}
+
+.provider-icon {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.provider-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.provider-name {
+  font-weight: 500;
+  font-size: 14px;
+  color: var(--foreground);
+}
+
+.provider-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--description);
+  margin-top: 2px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--line);
+}
+
+.dot.on {
+  background: var(--color-secondary);
+}
+
+.provider-main {
+  flex: 1;
+  padding: 16px 20px;
+  min-height: 0;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.provider-main .provider-panel {
+  min-height: 100%;
+}
+
+.mr-1 {
+  margin-right: 4px;
+}

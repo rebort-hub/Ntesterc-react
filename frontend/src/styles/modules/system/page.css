@@ -1,0 +1,24 @@
+﻿
+
+.system-page,
+.system-manage-page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.system-manage-page__more-arrow {
+  margin-left: 2px;
+  font-size: 10px;
+}
+
+.system-table-actions {
+  display: inline-flex;
+  max-width: 100%;
+  white-space: nowrap;
+}
+
+.system-table-op-cell {
+  white-space: nowrap;
+  text-align: center;
+}

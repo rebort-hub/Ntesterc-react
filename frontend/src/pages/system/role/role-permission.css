@@ -1,0 +1,85 @@
+.role-perm-drawer__layout {
+  display: flex;
+  gap: 0;
+  min-height: 480px;
+  height: 100%;
+}
+
+.role-perm-drawer__data {
+  flex: 0 0 240px;
+  border-right: 1px solid var(--color-line, #e5e5e5);
+  padding-right: 16px;
+}
+
+.role-perm-drawer__menu {
+  flex: 1;
+  min-width: 0;
+  padding-left: 16px;
+}
+
+.role-perm-drawer__section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.role-perm-drawer__section-title::before {
+  content: '';
+  width: 4px;
+  height: 16px;
+  background: var(--color-primary, #3b82f6);
+  border-radius: 1px;
+}
+
+.role-perm-drawer__toolbar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.role-perm-drawer__toolbar-input {
+  flex: 1;
+  min-width: 0;
+}
+
+.role-perm-drawer__toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.role-perm-drawer__tree-box {
+  border: 1px solid var(--color-line, #e5e5e5);
+  border-radius: 6px;
+  padding: 8px;
+  max-height: 60vh;
+}
+
+.role-perm-drawer__menu-tree-box {
+  max-height: 69vh;
+}
+
+@media (max-width: 900px) {
+  .role-perm-drawer__layout {
+    flex-direction: column;
+  }
+
+  .role-perm-drawer__data {
+    flex: none;
+    width: 100%;
+    border-right: none;
+    border-bottom: 1px solid var(--color-line, #e5e5e5);
+    padding-right: 0;
+    padding-bottom: 16px;
+  }
+
+  .role-perm-drawer__menu {
+    padding-left: 0;
+    padding-top: 16px;
+  }
+}

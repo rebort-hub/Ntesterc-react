@@ -1,0 +1,23 @@
+.app-code-editor {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid color-mix(in oklab, var(--color-primary) 22%, var(--line));
+  border-radius: 8px;
+  overflow: hidden;
+  background: #1a1b26;
+}
+
+.app-code-editor .monaco-editor,
+.app-code-editor .monaco-diff-editor {
+  border-radius: inherit;
+}
+
+.app-code-editor .monaco-editor .margin,
+.app-code-editor .monaco-editor .monaco-editor-background {
+  background-color: transparent;
+}
+
+.app-code-editor--fill {
+  flex: 1;
+  min-height: 0;
+}

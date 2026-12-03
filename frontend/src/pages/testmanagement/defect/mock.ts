@@ -1,0 +1,32 @@
+export const MOCK_DEFECTS = [
+  {
+    id: 'BUG-1024',
+    title: '错误密码未显示锁定提示',
+    severity: '严重',
+    status: '待修复',
+    assignee: '开发-张三',
+    plan: '系统登录模块测试计划',
+    reporter: '王五',
+    createdAt: '2024-05-21',
+  },
+  {
+    id: 'BUG-1025',
+    title: '微信 OAuth 回调偶发 404',
+    severity: '一般',
+    status: '修复中',
+    assignee: '开发-李四',
+    plan: '系统登录模块测试计划',
+    reporter: '赵六',
+    createdAt: '2024-05-22',
+  },
+  {
+    id: 'BUG-1020',
+    title: '登录页验证码刷新延迟',
+    severity: '轻微',
+    status: '已关闭',
+    assignee: '开发-王五',
+    plan: '系统登录模块测试计划',
+    reporter: '钱七',
+    createdAt: '2024-05-19',
+  },
+]

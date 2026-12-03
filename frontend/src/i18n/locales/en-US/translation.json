@@ -1,0 +1,419 @@
+{
+  "common": {
+    "lightTheme": "Light",
+    "darkTheme": "Dark",
+    "systemTheme": "System",
+    "backHome": "Back Home",
+    "expense": "Expense",
+    "revenue": "Revenue",
+    "active": "Active",
+    "inactive": "Inactive",
+    "disabled": "Disabled",
+    "error": "Error",
+    "licensed": "Licensed",
+    "unlicensed": "Unlicensed",
+    "allProject": "All Projects",
+    "quickAccess": "Quick Access",
+    "bulletin": "Bulletin",
+    "helpDoc": "Help Documents",
+    "updateFeeds": "Update Feeds",
+    "rememberPsd": "Remember Password",
+    "forgetPsd": "Forget Password",
+    "noData": "No Data",
+    "action": "Action",
+    "all": "All",
+    "fullTime": "Fulltime",
+    "partTime": "PartTime",
+    "internship": "Internship",
+    "male": "Male",
+    "female": "Female",
+    "file": "File",
+    "logs": "Logs",
+    "mail": "Mail",
+    "schedule": "Schedule",
+    "report": "Report",
+    "task": "Task",
+    "message": "Message",
+    "notice": "Notice",
+    "todo": "Todo",
+    "markAsRead": "Mark all As read",
+    "notifications": "Notifications",
+    "contactDetails": "Contact Details",
+    "accountLogin": "Account Login",
+    "qrCodeLogin": "QR Code Login",
+    "onLine": "Online",
+    "offline": "Offline"
+  },
+  "actions": {
+    "create": "Create",
+    "config": "Config",
+    "chat": "Chat",
+    "print": "Print",
+    "update": "Update",
+    "reset": "Reset",
+    "delete": "Delete",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "export": "Export",
+    "resend": "Resend",
+    "edit": "Edit",
+    "viewMore": "More",
+    "view": "View",
+    "login": "Login",
+    "logout": "Logout",
+    "submit": "Submit",
+    "disable": "Disable",
+    "enable": "Enable",
+    "approved": "Approved",
+    "rejected": "Rejected",
+    "reject": "Reject",
+    "activate": "Activate",
+    "sendEmail": "Send Email",
+    "search": "Search",
+    "send": "Send",
+    "more": "More"
+  },
+  "header": {
+    "aiChat": {
+      "title": "AI Chat Assistant",
+      "hint": "Quick chat — send and reply",
+      "openFull": "Full page"
+    },
+    "community": {
+      "reward": "Support Us",
+      "rewardHint": "Scan to tip and support the project",
+      "joinGroup": "Join Group",
+      "joinGroupHint": "Scan to join the community group",
+      "wechatPay": "WeChat Pay",
+      "alipay": "Alipay",
+      "qqGroup": "QQ Group",
+      "wechatGroup": "WeChat Group"
+    }
+  },
+  "banner": {
+    "loginTitle": "Login to Ntesterc"
+  },
+  "toast": {
+    "actionSucceed": "Action Succeed",
+    "createSucceed": "Create Succeed",
+    "updateSucceed": "Update Succeed"
+  },
+  "longText": {
+    "security": {
+      "accountPsdText": "Has been set.",
+      "securePhoneText": "Bound: 137****7788.",
+      "secureEmailText": "You haven't set secure email. The bound secure email address can be used to retrieve the password.",
+      "secureMFAText": "The MFA device is not bound. After binding, you can perform a second confirmation.",
+      "forgotPsdText": "Please enter your registered email address and we will send you a verification code."
+    },
+    "notice": {
+      "forgotPsdTitle": "Forgot password",
+      "app": "receive notifications of the messages in the App.",
+      "email": "receive emails of the messages, contracts, etc.",
+      "update": "receive updates notification.",
+      "notReceiveCode": "Don't receive the code",
+      "deleteWarning": "Are you sure to delete",
+      "unDoneWaring": "This action can not be undone.",
+      "enterEmailCode": "Enter email verification code",
+      "enterEmailCodeHint": "A code was sent to {{email}}. Enter the 6-digit code from your email.",
+      "resetPasswordTitle": "Reset password",
+      "resetPasswordHint": "Set a new login password",
+      "resetPasswordAction": "Reset password",
+      "resetPasswordSuccess": "Password updated. Please sign in with your new password.",
+      "codeSent": "Verification code sent. Please check your email.",
+      "codeVerified": "Verification code accepted",
+      "invalidEmail": "Please enter a valid email address",
+      "invalidCode": "Please enter a 6-digit verification code",
+      "passwordTooShort": "Password must be at least 6 characters",
+      "passwordMismatch": "Passwords do not match",
+      "emailPlaceholder": "Enter your bound email address",
+      "codePlaceholder": "Enter 6-digit code",
+      "newPasswordPlaceholder": "New password",
+      "confirmPasswordPlaceholder": "Confirm new password",
+      "resendIn": "Resend in {{seconds}}s",
+      "backToLogin": "Back to login"
+    },
+    "tips": {
+      "qrcodeLogin": "After scanning the QR code, click the confirmation button to complete the login.",
+      "orContinueWith": "Or continue with"
+    }
+  },
+  "projectStatus": {
+    "created": "Created",
+    "planning": "Planning",
+    "reviewing": "Reviewing",
+    "approved": "Approved",
+    "developing": "Developing",
+    "testing": "Testing",
+    "deployed": "Deployed",
+    "completed": "Completed",
+    "closed": "Closed",
+    "paused": "Paused",
+    "archived": "Archived"
+  },
+  "tags": {
+    "info": "Info",
+    "notice": "Notice",
+    "event": "Events"
+  },
+  "menus": {
+    "workbench": "Workbench",
+    "chat": {
+      "DEFAULT": "Chat"
+    },
+    "dashboard": {
+      "DEFAULT": "Dashboard",
+      "analysis": "Analysis"
+    },
+    "userManagement": {
+      "DEFAULT": "User",
+      "staff": "Staff"
+    },
+    "operation": {
+      "DEFAULT": "Operation",
+      "appManagement": "Apps"
+    },
+    "businessManagement": {
+      "DEFAULT": "Business",
+      "customer": "Customer"
+    },
+    "demos": {
+      "DEFAULT": "Demos",
+      "error": {
+        "DEFAULT": "Error",
+        "403": "403",
+        "404": "404",
+        "500": "500"
+      },
+      "result": {
+        "DEFAULT": "Result",
+        "success": "Success",
+        "fail": "Fail"
+      }
+    },
+    "account": {
+      "DEFAULT": "Account",
+      "center": "Account Center",
+      "officialWebsite": "Official Website",
+      "setting": "Account Setting"
+    }
+  },
+  "error": {
+    "notFound": "The page you visited does not exist",
+    "forbidden": "You are not authorized to access this page",
+    "serverError": "Something wen t wrong with the server, please try again later"
+  },
+  "result": {
+    "submitSuccess": "Submit Success",
+    "submitFail": "Submit Fail",
+    "toModify": "To Modify"
+  },
+  "dashboard": {
+    "analysis": {
+      "title": "Analysis",
+      "totalConsumers": "Total Consumers",
+      "totalSales": "Total Sales",
+      "orderPerDay": "Order Per Day",
+      "transactionPerDay": "Transaction Per Day",
+      "sales": "Sales($)",
+      "customerRegion": "Customer Region"
+    }
+  },
+  "status": {
+    "employed": "Employed",
+    "resigned": "Resigned",
+    "warning": "Warning"
+  },
+  "auth": {
+    "role": {
+      "title": "Role",
+      "superAdmin": "Super Admin",
+      "admin": "Admin",
+      "user": "User"
+    }
+  },
+  "apps": {
+    "addApp": "Add App"
+  },
+  "chat": {
+    "videoCall": "Video Call",
+    "audioCall": "Audio Call",
+    "pin": "Pin",
+    "muteNotice": "Mute Notification",
+    "deleteChat": "Delete Chat"
+  },
+  "orders": {
+    "recentOrders": "Recent Orders",
+    "orderId": "Order ID",
+    "productName": "Product Name",
+    "paymentAmount": "Amount",
+    "paymentMethod": {
+      "DEFAULT": "Payment Method",
+      "wechatPay": "WeChat Pay",
+      "alipay": "Alipay",
+      "cashPay": "Cash",
+      "credit": "Credit Card",
+      "paypal": "PayPal"
+    },
+    "paymentTime": "Payment Time",
+    "orderTime": "Order Time",
+    "status": {
+      "DEFAULT": "Order Status",
+      "pending": "Pending",
+      "paid": "Paid",
+      "shipped": "Shipped",
+      "processing": "Processing",
+      "completed": "Completed",
+      "cancelled": "Cancelled",
+      "refunded": "Refunded"
+    }
+  },
+  "customers": {
+    "totalCustomers": "Total Customers",
+    "churnsRate": "Churns Rate",
+    "refunds": "Refunds",
+    "detail": "Customer Detail",
+    "create": "Create",
+    "tags": {
+      "ordinary": "Ordinary",
+      "vip": "VIP",
+      "corporate": "Corporate"
+    },
+    "status": {
+      "active": "Active",
+      "forbidden": "Forbidden",
+      "reviewing": "Reviewing",
+      "churned": "Churned"
+    },
+    "profile": {
+      "name": "Name",
+      "phone": "Phone",
+      "email": "Email",
+      "wechat": "WeChat",
+      "address": "Address",
+      "birthday": "Birthday",
+      "sex": "Sex",
+      "memberType": "Member Type",
+      "status": "Status",
+      "owner": "Owner"
+    }
+  },
+  "account": {
+    "myProject": "My Project",
+    "basicSetting": "Basic Information",
+    "securitySetting": "Security Setting",
+    "notificationSetting": "Notification Setting",
+    "create": "Create",
+    "profile": {
+      "title": "Profile",
+      "name": "Name",
+      "nickname": "Nickname",
+      "email": "Email",
+      "corpEmail": "Corp Email",
+      "bio": "Bio",
+      "contact": "Contact",
+      "country": "Country",
+      "position": "Position",
+      "join": "Join",
+      "startDate": "Start Time",
+      "serviceTime": "Service Time",
+      "salary": "Salary",
+      "employeeStatus": "Status",
+      "sex": "Sex",
+      "contract": "Contract",
+      "positionLevel": "Position Level"
+    },
+    "security": {
+      "title": "Security",
+      "token": "Token",
+      "appKeys": "App Keys",
+      "accountPsd": "Account Password",
+      "securePhone": "Secure Phone",
+      "secureMail": "Secure Mail"
+    },
+    "notification": {
+      "title": "Notification",
+      "appNoticeTitle": "App Notification",
+      "emailNoticeTitle": "Email Notification",
+      "updateNoticeTitle": "Update Notification"
+    },
+    "team": {
+      "title": "Teams"
+    },
+    "usage": {
+      "title": "Usage"
+    }
+  },
+  "themeSettings": {
+    "title": "Theme Settings",
+    "themeStyle": "Theme Style",
+    "menuLayout": "Menu Layout",
+    "menuStyle": "Menu Style",
+    "primaryColor": "Primary Color",
+    "customColor": "Custom Color",
+    "boxStyle": "Box Style",
+    "containerWidth": "Container Width",
+    "basicConfig": "Basic Configuration",
+    "pageAnimation": "Page Animation",
+    "showBreadcrumb": "Show Breadcrumb",
+    "pageTransition": "Page Transition",
+    "showProgressBar": "Loading Progress Bar",
+    "multiTabs": "Multi Tabs",
+    "watermarkVisible": "Global Watermark",
+    "resetDefault": "Reset to Default",
+    "saveSettings": "Save Settings",
+    "modes": {
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    },
+    "layouts": {
+      "vertical": "Vertical",
+      "horizontal": "Horizontal",
+      "mixed": "Mixed",
+      "dual": "Dual Column"
+    },
+    "menuStyles": {
+      "simple": "Simple",
+      "card": "Card",
+      "outline": "Outline",
+      "immersive": "Immersive",
+      "glass": "Frosted Glass",
+      "dark": "Dark"
+    },
+    "boxStyles": {
+      "border": "Border",
+      "shadow": "Shadow"
+    },
+    "containerWidths": {
+      "full": "Full Width",
+      "fixed": "Fixed Width"
+    },
+    "transitions": {
+      "fade": "Fade",
+      "slide": "Slide",
+      "none": "None"
+    }
+  },
+  "tabs": {
+    "refresh": "Refresh",
+    "pin": "Pin",
+    "unpin": "Unpin",
+    "contentFullscreen": "Content Fullscreen",
+    "closeLeft": "Close Left",
+    "closeRight": "Close Right",
+    "closeOthers": "Close Others",
+    "closeAll": "Close All",
+    "more": "More Tabs",
+    "quickActions": "Tab Actions"
+  },
+  "position": {
+    "uiDesigner": "UI Designer",
+    "frontendDeveloper": "Frontend Developer",
+    "backendDeveloper": "Backend Developer",
+    "aiEngineer": "AI Engineer",
+    "productManager": "Product Manager",
+    "accounting": "Accounting",
+    "hr": "HR"
+  }
+}

@@ -1,0 +1,37 @@
+/* variables not about theme */
+:root {
+  --sidebar-width: 280px;
+  --header-height: calc(var(--spacing) * 16);
+
+  /* 表单控件统一高度 */
+  --control-height: 2.2rem;
+  --control-height-sm: 2.2rem;
+  --control-height-nested: calc(var(--control-height) - 0.375rem);
+
+  /* scrollbar */
+  --scrollbar-size: 4px;
+  --scrollbar-thumb: color-mix(in oklab, var(--color-neutral-400) 55%, transparent);
+  --scrollbar-thumb-hover: color-mix(in oklab, var(--color-neutral-500) 75%, transparent);
+
+  /* reaviz tooltip variables */
+  --tooltip-background: color-mix(in oklab, var(--color-stone-200) 94%, transparent);
+
+  --tooltip-color: var(--foreground);
+  --tooltip-border-radius: 5px;
+  --tooltip-spacing: 5px;
+
+  --chart-background: rgb(51, 51, 51);
+  --chart-color: #fff;
+
+  --chart-handle-fill: #2c343a;
+  --chart-handle-stroke: #67c2e4;
+  --chart-handle-drag-fill: transparent;
+  --chart-handle-dots: #67c2e4;
+  --chart-handle-line: #67c2e4;
+}
+
+:root[data-theme='dark'] {
+  --tooltip-background: color-mix(in oklab, var(--color-stone-900) 94%, transparent);
+  --scrollbar-thumb: color-mix(in oklab, var(--color-neutral-500) 50%, transparent);
+  --scrollbar-thumb-hover: color-mix(in oklab, var(--color-neutral-400) 70%, transparent);
+}

@@ -1,0 +1,29 @@
+.user-manage-page {
+  display: flex;
+  gap: 16px;
+  min-height: 100%;
+}
+
+.user-manage-page__dept {
+  flex-shrink: 0;
+  width: 232px;
+}
+
+.user-manage-page__dept-tree {
+  max-height: calc(100vh - 220px);
+}
+
+.user-manage-page__main {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 800px) {
+  .user-manage-page {
+    flex-direction: column;
+  }
+
+  .user-manage-page__dept {
+    width: 100%;
+  }
+}

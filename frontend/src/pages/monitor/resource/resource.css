@@ -1,0 +1,68 @@
+.file-stats-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.file-stat-item {
+  padding: 16px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--background);
+}
+
+.file-stat-item--primary {
+  border-color: color-mix(in oklab, var(--color-primary) 35%, var(--line));
+  background: color-mix(in oklab, var(--color-primary) 10%, var(--background));
+}
+
+.file-stat-item--primary .file-stat-value {
+  color: var(--color-primary);
+}
+
+.file-stat-item--secondary {
+  border-color: color-mix(in oklab, var(--color-secondary) 35%, var(--line));
+  background: color-mix(in oklab, var(--color-secondary) 10%, var(--background));
+}
+
+.file-stat-item--secondary .file-stat-value {
+  color: var(--color-secondary);
+}
+
+.file-stat-item--warning {
+  border-color: color-mix(in oklab, var(--color-warning) 35%, var(--line));
+  background: color-mix(in oklab, var(--color-warning) 10%, var(--background));
+}
+
+.file-stat-item--warning .file-stat-value {
+  color: var(--color-warning);
+}
+
+.file-stat-item--accent {
+  border-color: color-mix(in oklab, var(--color-violet-500, #8b5cf6) 35%, var(--line));
+  background: color-mix(in oklab, var(--color-violet-500, #8b5cf6) 10%, var(--background));
+}
+
+.file-stat-item--accent .file-stat-value {
+  color: var(--color-violet-600, #7c3aed);
+}
+
+.file-stat-value {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--foreground);
+}
+
+.file-stat-label {
+  margin-top: 6px;
+  color: var(--description);
+  font-size: 13px;
+}
+
+@media (max-width: 768px) {
+  .file-stats-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

@@ -1,0 +1,59 @@
+.model-selector {
+  min-height: 120px;
+}
+
+.model-group + .model-group {
+  margin-top: 12px;
+}
+
+.model-group-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--description);
+}
+
+.provider-icon {
+  width: 16px;
+  height: 16px;
+  object-fit: contain;
+}
+
+.model-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 12px;
+  margin-bottom: 6px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.model-item:hover {
+  border-color: color-mix(in oklab, var(--color-primary) 45%, var(--line));
+}
+
+.model-item.active {
+  border-color: var(--color-primary);
+  background: color-mix(in oklab, var(--color-primary) 12%, var(--background));
+}
+
+.model-name {
+  font-size: 14px;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--foreground);
+}
+
+.check-icon {
+  color: var(--color-primary);
+  flex-shrink: 0;
+}

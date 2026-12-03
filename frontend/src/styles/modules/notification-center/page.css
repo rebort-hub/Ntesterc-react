@@ -1,0 +1,414 @@
+.notify-center-page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-height: 0;
+  flex: 1;
+  padding: 16px 20px 24px;
+  box-sizing: border-box;
+  color: var(--foreground);
+}
+
+.notify-center-page__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.notify-center-page__heading {
+  min-width: 0;
+  flex: 1 1 320px;
+}
+
+.notify-center-page__title {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--foreground);
+}
+
+.notify-center-page__desc {
+  margin: 6px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--description);
+  max-width: 720px;
+}
+
+.notify-center-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.notify-channel-section {
+  padding: 16px 18px 18px !important;
+}
+
+.notify-channel-section__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.notify-channel-section__toolbar-left {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.notify-channel-section__count {
+  font-size: 13px;
+  color: var(--description);
+}
+
+.notify-channel-section__filter {
+  min-width: 140px;
+}
+
+.notify-channel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.notify-channel-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 220px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--background);
+  box-shadow: 0 1px 2px color-mix(in oklab, var(--foreground) 6%, transparent);
+  transition: box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.notify-channel-card:hover {
+  border-color: color-mix(in oklab, var(--color-primary) 28%, var(--line));
+  box-shadow: 0 4px 14px color-mix(in oklab, var(--foreground) 8%, transparent);
+}
+
+.notify-channel-card__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.notify-channel-card__brand {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  min-width: 0;
+}
+
+.notify-channel-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.notify-channel-card__name {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--foreground);
+  line-height: 1.35;
+}
+
+.notify-channel-card__type {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: var(--description);
+}
+
+.notify-channel-card__desc {
+  margin: 0 0 14px;
+  font-size: 12px;
+  line-height: 1.55;
+  color: var(--description);
+  min-height: 38px;
+}
+
+.notify-channel-card__stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 14px;
+}
+
+.notify-channel-card__stat-label {
+  display: block;
+  font-size: 12px;
+  color: var(--description);
+  margin-bottom: 4px;
+}
+
+.notify-channel-card__stat-value {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--foreground);
+  line-height: 1.1;
+}
+
+.notify-channel-card__stat-value.is-muted {
+  color: var(--description);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.notify-channel-card__footer {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.notify-channel-card__icon-btn,
+.notify-channel-card__more {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--background);
+  color: var(--description);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: color 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+}
+
+.notify-channel-card__icon-btn {
+  flex: 1;
+  color: var(--color-primary);
+  border-color: color-mix(in oklab, var(--color-primary) 24%, var(--line));
+  background: color-mix(in oklab, var(--color-primary) 8%, var(--background));
+}
+
+.notify-channel-card__icon-btn:hover,
+.notify-channel-card__more:hover {
+  color: var(--foreground);
+  background: var(--neutral);
+}
+
+.notify-channel-card__icon-btn:hover {
+  color: var(--color-primary);
+  border-color: color-mix(in oklab, var(--color-primary) 40%, var(--line));
+}
+
+.notify-channel-empty {
+  grid-column: 1 / -1;
+  padding: 48px 16px;
+  text-align: center;
+  color: var(--description);
+  font-size: 14px;
+  border: 1px dashed var(--line);
+  border-radius: 14px;
+  background: color-mix(in oklab, var(--neutral) 50%, var(--background));
+}
+
+
+.notify-record-section {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  padding: 0 !important;
+}
+
+.notify-record-section__head {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px 12px;
+}
+
+.notify-record-section__title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--foreground);
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.notify-record-section__controls {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  min-width: 0;
+  flex: 1;
+}
+
+.notify-record-section__tabs {
+  display: inline-flex;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 10px;
+  background: var(--neutral);
+  border: 1px solid var(--line);
+}
+
+.notify-record-section__tab {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  font-size: 13px;
+  color: var(--description);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.notify-record-section__tab.is-active {
+  background: var(--background);
+  color: var(--color-primary);
+  font-weight: 600;
+  box-shadow: 0 1px 2px color-mix(in oklab, var(--foreground) 8%, transparent);
+}
+
+.notify-record-section__date {
+  width: 220px;
+  min-width: 160px;
+  flex: 0 1 220px;
+}
+
+.notify-record-section__icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--background);
+  color: var(--color-primary);
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: color 0.15s ease, background 0.15s ease;
+}
+
+.notify-record-section__icon-btn:hover {
+  background: var(--neutral);
+  color: var(--color-primary);
+}
+
+.notify-record-section__body {
+  padding: 0 18px 18px;
+}
+
+.notify-record-table .app-table__viewport {
+  max-height: none !important;
+  overflow-y: visible;
+}
+
+.notify-record-table .table-pagination {
+  margin-top: 12px;
+  padding-bottom: 4px;
+}
+
+.notify-record-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.notify-record-status__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.notify-record-status__dot.is-sent {
+  background: #10b981;
+}
+
+.notify-record-status__dot.is-failed {
+  background: #ef4444;
+}
+
+.notify-record-status__dot.is-pending {
+  background: #f59e0b;
+}
+
+.notify-record-channel {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.notify-record-channel__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.notify-record-link {
+  border: none;
+  background: transparent;
+  padding: 0;
+  color: var(--color-primary);
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.notify-record-link:hover {
+  text-decoration: underline;
+}
+
+.notify-center-page__hint {
+  margin: 0;
+  font-size: 12px;
+  color: var(--description);
+}
+
+@media (max-width: 900px) {
+  .notify-channel-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .notify-record-section__head {
+    flex-wrap: wrap;
+  }
+
+  .notify-record-section__controls {
+    flex: 1 1 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .notify-record-section__date {
+    flex: 1 1 180px;
+    width: auto;
+  }
+}

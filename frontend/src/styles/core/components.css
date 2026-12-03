@@ -1,0 +1,197 @@
+@layer components {
+ 
+  .state-tint-primary {
+    color: var(--color-primary);
+    background: color-mix(in oklab, var(--color-primary) var(--accent-fill), var(--background));
+  }
+
+  .state-tint-primary-bordered {
+    color: var(--color-primary);
+    border-color: color-mix(in oklab, var(--color-primary) var(--accent-border), var(--line));
+    background: color-mix(in oklab, var(--color-primary) var(--accent-fill), var(--background));
+  }
+
+  .state-tint-secondary-bordered {
+    color: var(--color-secondary);
+    border-color: color-mix(in oklab, var(--color-secondary) var(--accent-border), var(--line));
+    background: color-mix(in oklab, var(--color-secondary) var(--accent-fill), var(--background));
+  }
+
+  .state-tint-warning-bordered {
+    color: var(--color-warning);
+    border-color: color-mix(in oklab, var(--color-warning) var(--accent-border), var(--line));
+    background: color-mix(in oklab, var(--color-warning) var(--accent-fill), var(--background));
+  }
+
+  .state-tint-danger-bordered {
+    color: var(--color-danger);
+    border-color: color-mix(in oklab, var(--color-danger) var(--accent-border), var(--line));
+    background: color-mix(in oklab, var(--color-danger) var(--accent-fill), var(--background));
+  }
+
+  .state-tint-neutral-bordered {
+    color: var(--foreground);
+    border-color: color-mix(in oklab, var(--foreground) 18%, var(--line));
+    background: color-mix(in oklab, var(--foreground) var(--accent-fill-subtle), var(--background));
+  }
+
+  .panel,
+  .content-card {
+    @apply bg-background border-line rounded-xl border p-4;
+  }
+
+  .search-bar {
+    @apply flex flex-wrap items-center gap-x-4 gap-y-2 !py-3 !px-4;
+  }
+
+  .search-bar__fields {
+    @apply flex min-w-0 flex-1 flex-wrap items-center gap-x-5 gap-y-2;
+  }
+
+  .search-bar__actions {
+    @apply ml-auto flex shrink-0 items-center gap-2;
+  }
+
+  .search-bar__reset-btn {
+    border: 1px solid var(--line) !important;
+    background: var(--background) !important;
+    color: var(--foreground) !important;
+    box-shadow: none;
+    opacity: 1 !important;
+  }
+
+  .search-bar__reset-btn:not(:disabled):hover {
+    border-color: color-mix(in oklab, var(--foreground) 18%, var(--line)) !important;
+    background: color-mix(in oklab, var(--neutral) 45%, var(--background)) !important;
+    color: var(--foreground) !important;
+    opacity: 1 !important;
+  }
+
+  .control-h {
+    box-sizing: border-box;
+    height: var(--control-height);
+    min-height: var(--control-height);
+  }
+
+  .control-h-sm {
+    box-sizing: border-box;
+    height: var(--control-height-sm);
+    min-height: var(--control-height-sm);
+  }
+
+  .control-h-nested {
+    box-sizing: border-box;
+    height: var(--control-height-nested);
+    min-height: var(--control-height-nested);
+  }
+
+  .app-table-card__body {
+    @apply flex min-h-0 flex-1 flex-col p-3;
+  }
+
+  .app-table-card__body .app-table {
+    flex: 1 1 0;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .app-table-card__body .app-table__viewport {
+    flex: 1 1 0;
+    min-height: 12rem;
+    max-height: none !important;
+    overflow-y: auto;
+  }
+
+  .app-table-card__body .table-pagination {
+    flex-shrink: 0;
+  }
+
+  .module-dialog-body {
+    @apply flex flex-col gap-3 py-1;
+  }
+
+  .module-dialog-body [data-slot='form-filed-content'] > div,
+  .module-dialog-body [data-slot='form-filed-content'] .group {
+    width: 100%;
+  }
+
+  .form-toolbar {
+    @apply flex items-center gap-2;
+  }
+
+  .table-action-icon {
+    @apply inline-flex shrink-0 cursor-pointer items-center justify-center rounded-md border transition-[background-color,border-color,color,box-shadow] duration-200 outline-none disabled:cursor-not-allowed disabled:opacity-50 focus-visible:ring-3;
+    width: var(--control-height-sm);
+    min-width: var(--control-height-sm);
+  }
+
+  .table-action-icon--primary {
+    @apply text-primary focus-visible:ring-primary/30;
+    border-color: color-mix(in oklab, var(--color-primary) var(--accent-border), var(--line));
+    background: color-mix(in oklab, var(--color-primary) var(--accent-fill), var(--background));
+  }
+
+  .table-action-icon--primary:not(:disabled):hover {
+    @apply border-primary bg-primary text-white;
+  }
+
+  .table-action-icon--danger {
+    @apply text-danger focus-visible:ring-danger/30;
+    border-color: color-mix(in oklab, var(--color-danger) var(--accent-border), var(--line));
+    background: color-mix(in oklab, var(--color-danger) var(--accent-fill), var(--background));
+  }
+
+  .table-action-icon--danger:not(:disabled):hover {
+    @apply border-danger bg-danger text-white;
+  }
+
+  .table-action-icon--secondary {
+    @apply text-secondary focus-visible:ring-secondary/30;
+    border-color: color-mix(in oklab, var(--color-secondary) var(--accent-border), var(--line));
+    background: color-mix(in oklab, var(--color-secondary) var(--accent-fill), var(--background));
+  }
+
+  .table-action-icon--secondary:not(:disabled):hover {
+    @apply border-secondary bg-secondary text-white;
+  }
+
+  .table-action-icon--warning {
+    @apply text-warning focus-visible:ring-warning/30;
+    border-color: color-mix(in oklab, var(--color-warning) var(--accent-border), var(--line));
+    background: color-mix(in oklab, var(--color-warning) var(--accent-fill), var(--background));
+  }
+
+  .table-action-icon--warning:not(:disabled):hover {
+    @apply border-warning bg-warning text-white;
+  }
+
+  .table-action-icon--neutral {
+    @apply text-foreground focus-visible:ring-neutral-400/30;
+    border-color: color-mix(in oklab, var(--foreground) 18%, var(--line));
+    background: color-mix(in oklab, var(--foreground) var(--accent-fill-subtle), var(--background));
+  }
+
+  .table-action-icon--neutral:not(:disabled):hover {
+    @apply border-neutral-600 bg-neutral-600 text-white dark:border-neutral-500 dark:bg-neutral-500;
+  }
+
+  .table-action-icon:not(:disabled):hover svg {
+    @apply text-white;
+  }
+
+  [data-variant='bordered']:not(:disabled):hover svg {
+    @apply text-white;
+  }
+
+  [data-variant='bordered']:not(:disabled):hover {
+    color: #fff;
+  }
+
+  .dropdown-menu--content {
+    @apply border-line bg-background data-[state=open]:animate-zoom-fade-in data-[state=closed]:animate-zoom-fade-out relative z-(--popup) min-w-25 origin-(--radix-dropdown-menu-content-transform-origin) rounded-md border p-1 outline-none;
+  }
+  .dropdown-menu--item {
+    @apply focus:bg-primary data-disabled:text-description flex cursor-default items-center gap-1 rounded p-2 text-sm transition-colors outline-none focus:text-white data-disabled:cursor-not-allowed;
+  }
+}

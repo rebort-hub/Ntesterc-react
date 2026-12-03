@@ -1,0 +1,390 @@
+.defect-page {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.defect-stats-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: stretch;
+}
+
+.defect-stats-metrics {
+  flex: 1 1 640px;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 0.55rem;
+  min-width: 0;
+}
+
+@media (max-width: 1280px) {
+  .defect-stats-metrics {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .defect-stats-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.defect-stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-height: 96px;
+  padding: 0.7rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  background: var(--background);
+  text-align: left;
+  cursor: pointer;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.defect-stat-card:hover {
+  border-color: color-mix(in oklab, var(--foreground) 18%, var(--line));
+  box-shadow: 0 1px 2px color-mix(in oklab, var(--foreground) 6%, transparent);
+}
+
+.defect-stat-card.is-active {
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 1px color-mix(in oklab, var(--color-primary) 28%, transparent);
+}
+
+.defect-stat-card.is-skeleton {
+  background: color-mix(in oklab, var(--muted) 55%, transparent);
+  cursor: default;
+}
+
+.defect-stat-card__head {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.defect-stat-card__icon {
+  display: inline-flex;
+  width: 1.55rem;
+  height: 1.55rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.4rem;
+}
+
+.defect-stat-card__label {
+  font-size: 0.78rem;
+  color: var(--muted-foreground);
+  font-weight: 500;
+}
+
+.defect-stat-card__value {
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--foreground);
+  letter-spacing: -0.02em;
+}
+
+.defect-stat-card__value.is-primary {
+  color: var(--color-primary);
+}
+
+.defect-stat-delta {
+  font-size: 0.7rem;
+}
+
+.defect-stat-delta.is-up {
+  color: #16a34a;
+}
+
+.defect-stat-delta.is-down {
+  color: #dc2626;
+}
+
+.defect-stat-delta.is-flat {
+  color: var(--muted-foreground);
+}
+
+.defect-stat-card.tone-blue .defect-stat-card__icon {
+  color: #2563eb;
+  background: color-mix(in oklab, #2563eb 12%, transparent);
+}
+
+.defect-stat-card.tone-orange .defect-stat-card__icon {
+  color: #ea580c;
+  background: color-mix(in oklab, #ea580c 12%, transparent);
+}
+
+.defect-stat-card.tone-amber .defect-stat-card__icon {
+  color: #d97706;
+  background: color-mix(in oklab, #d97706 14%, transparent);
+}
+
+.defect-stat-card.tone-violet .defect-stat-card__icon {
+  color: #7c3aed;
+  background: color-mix(in oklab, #7c3aed 12%, transparent);
+}
+
+.defect-stat-card.tone-green .defect-stat-card__icon {
+  color: #16a34a;
+  background: color-mix(in oklab, #16a34a 12%, transparent);
+}
+
+.defect-stat-card.tone-red .defect-stat-card__icon {
+  color: #dc2626;
+  background: color-mix(in oklab, #dc2626 12%, transparent);
+}
+
+.defect-stats-actions {
+  flex: 0 0 auto;
+  min-width: 220px;
+  max-width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 0.7rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  background: var(--background);
+}
+
+.defect-stats-actions__title {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--muted-foreground);
+}
+
+.defect-stats-actions__btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+/* 禅道风格紧凑列表 */
+.defect-page .content-card {
+  gap: 0;
+}
+
+.defect-page .app-table {
+  --app-table-font-size: 12px;
+  --app-table-max-height: 36rem;
+}
+
+.defect-page .app-table__th {
+  padding: 0.3rem 0.5rem;
+  font-size: 12px;
+}
+
+.defect-page .app-table__td {
+  padding: 0.22rem 0.5rem;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.defect-page .system-table-op-cell {
+  gap: 0.1rem;
+}
+
+.defect-title-link {
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.defect-title-link:hover {
+  text-decoration: underline;
+}
+
+.defect-code-cell {
+  font-variant-numeric: tabular-nums;
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+
+.defect-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-height: calc(100vh - 8rem);
+}
+
+.defect-detail-loading {
+  padding: 3rem 1rem;
+  text-align: center;
+  color: var(--muted-foreground);
+}
+
+.defect-detail-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  background: var(--background);
+}
+
+.defect-detail-header__bar,
+.defect-detail-header__nav {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.defect-detail-header__bar {
+  justify-content: space-between;
+}
+
+.defect-detail-header__title {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  min-width: 0;
+}
+
+.defect-detail-id {
+  flex-shrink: 0;
+  padding: 0.1rem 0.45rem;
+  border-radius: 0.3rem;
+  background: color-mix(in oklab, var(--muted) 80%, transparent);
+  color: var(--muted-foreground);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.defect-detail-title {
+  flex: 1;
+  margin: 0;
+  min-width: 0;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  font-size: 1.05rem;
+  font-weight: 650;
+  line-height: 1.45;
+  word-break: break-word;
+}
+
+.defect-detail-tags {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.3rem;
+  padding-top: 0.15rem;
+}
+
+.defect-detail-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 0.75rem;
+  align-items: start;
+}
+
+.defect-detail-main,
+.defect-detail-side {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.defect-detail-card {
+  padding: 0.9rem 1rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  background: var(--background);
+}
+
+.defect-detail-card h2 {
+  margin: 0 0 0.75rem;
+  font-size: 0.92rem;
+  font-weight: 650;
+}
+
+.defect-detail-rich.wang-html {
+  font-size: 0.9rem;
+}
+
+.defect-detail-empty,
+.defect-detail-plain {
+  color: var(--muted-foreground);
+  font-size: 0.875rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.defect-detail-plain {
+  color: var(--foreground);
+}
+
+.defect-meta-row {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  gap: 0.5rem;
+  align-items: start;
+  padding: 0.38rem 0;
+  border-top: 1px solid color-mix(in oklab, var(--line) 70%, transparent);
+  font-size: 0.82rem;
+}
+
+.defect-meta-row:first-of-type {
+  border-top: 0;
+}
+
+.defect-meta-label {
+  color: var(--muted-foreground);
+  text-align: left;
+}
+
+.defect-meta-value {
+  min-width: 0;
+  color: var(--foreground);
+  word-break: break-word;
+}
+
+.defect-life-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.defect-life-time {
+  color: var(--muted-foreground);
+  font-size: 0.75rem;
+}
+
+.defect-detail-actions {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  background: color-mix(in oklab, var(--background) 94%, var(--foreground));
+}
+
+.defect-detail .comment-panel {
+  margin: 0;
+  border: 0;
+  padding: 0;
+  background: transparent;
+}
+
+@media (max-width: 1100px) {
+  .defect-detail-body {
+    grid-template-columns: 1fr;
+  }
+
+  .defect-detail-header__title {
+    flex-wrap: wrap;
+  }
+}

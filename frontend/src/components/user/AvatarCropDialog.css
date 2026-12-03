@@ -1,0 +1,38 @@
+.avatar-crop-dialog__body {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-bottom: 4px;
+}
+
+.avatar-crop-dialog__preview {
+  position: relative;
+  height: 320px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--background);
+}
+
+.avatar-crop-dialog__zoom {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar-crop-dialog__zoom-label {
+  flex-shrink: 0;
+  color: var(--description);
+  font-size: 13px;
+}
+
+.avatar-crop-dialog__zoom input {
+  width: 100%;
+}
+
+.avatar-crop-dialog__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding-top: 4px;
+}

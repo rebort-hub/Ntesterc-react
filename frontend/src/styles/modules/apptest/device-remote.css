@@ -1,0 +1,317 @@
+/* APP 设备远程控制 / Agent 配对 */
+
+.agent-pair-dialog__hint {
+  margin: 0 0 14px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text-secondary, #64748b);
+}
+
+.agent-pair-dialog__row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.agent-pair-dialog__row > :first-child {
+  flex: 1;
+  min-width: 0;
+}
+
+.agent-pair-dialog__meta {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: var(--text-secondary, #64748b);
+}
+
+.agent-pair-dialog__agents {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-color, #e2e8f0);
+}
+
+.agent-pair-dialog__agents-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.agent-pair-dialog__agents-head h4 {
+  margin: 0;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.agent-pair-dialog__empty {
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-secondary, #64748b);
+}
+
+.agent-pair-dialog__agent-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 220px;
+  overflow: auto;
+}
+
+.agent-pair-dialog__agent-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 8px;
+  background: var(--bg-elevated, #f8fafc);
+}
+
+.agent-pair-dialog__agent-main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.agent-pair-dialog__agent-name {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.agent-pair-dialog__agent-host,
+.agent-pair-dialog__agent-count {
+  font-size: 12px;
+  color: var(--text-secondary, #64748b);
+}
+
+.device-remote-control {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-height: 520px;
+}
+
+.device-remote-control__workspace {
+  flex: 1;
+  min-height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 12px 8px;
+  background: linear-gradient(180deg, #1e293b 0%, #0f172a 100%);
+  border-radius: 12px;
+}
+
+.device-remote-control__stage {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.device-remote-control:not(.device-cloud-v2) .device-remote-control__phone {
+  height: min(520px, 70vh);
+  width: auto;
+  max-width: min(100%, 320px);
+}
+
+.device-remote-control__bezel {
+  height: 100%;
+  padding: 14px 10px 18px;
+  background: linear-gradient(160deg, #3f3f46 0%, #27272a 45%, #18181b 100%);
+  border-radius: 32px;
+  box-shadow:
+    0 12px 40px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  display: flex;
+  flex-direction: column;
+}
+
+.device-remote-control__speaker {
+  width: 48px;
+  height: 4px;
+  margin: 0 auto 10px;
+  border-radius: 4px;
+  background: rgba(0, 0, 0, 0.45);
+  flex-shrink: 0;
+}
+
+.device-remote-control__display {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  background: #000;
+  border-radius: 6px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+}
+
+.device-remote-control__display:active {
+  cursor: grabbing;
+}
+
+.device-remote-control__media {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+  display: block;
+}
+
+.device-remote-control__media.is-hidden {
+  display: none;
+}
+
+.device-remote-control__placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  text-align: center;
+  font-size: 13px;
+  line-height: 1.5;
+  color: rgba(248, 250, 252, 0.78);
+  background: rgba(0, 0, 0, 0.35);
+}
+
+.device-remote-control__online {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.35);
+  animation: device-remote-pulse 2s ease-in-out infinite;
+}
+
+.device-remote-control__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 12px;
+  background: var(--bg-elevated, #f8fafc);
+  border: 1px solid var(--border-color, #e2e8f0);
+  border-radius: 10px;
+}
+
+.device-remote-control__input-row {
+  display: flex;
+  gap: 8px;
+}
+
+.device-remote-control__input-row > :first-child {
+  flex: 1;
+}
+
+.device-remote-control__status {
+  font-size: 12px;
+  color: var(--text-secondary, #64748b);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.device-remote-control__resolution {
+  margin-left: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  opacity: 0.75;
+}
+
+.device-remote-control .status-dot {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: #94a3b8;
+}
+
+.device-remote-control .status-dot.on {
+  background: #22c55e;
+}
+
+.device-remote-control .status-dot.warn {
+  background: #f59e0b;
+}
+
+.device-remote-control .status-dot.off {
+  background: #94a3b8;
+}
+
+.device-control-key-bar {
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 8px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+}
+
+.device-control-key-bar__btn {
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.88);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.device-control-key-bar__btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.device-control-key-bar__btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@keyframes device-remote-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+
+@media (max-width: 720px) {
+  .device-remote-control__workspace {
+    flex-direction: column;
+    min-height: 360px;
+  }
+
+  .device-control-key-bar {
+    flex-direction: row;
+  }
+}

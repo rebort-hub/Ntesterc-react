@@ -1,0 +1,57 @@
+.dialog-body-inner {
+  padding: 0;
+}
+
+.dialog-desc {
+  margin: 0 0 16px;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--el-text-color-secondary, #8c8c8c);
+}
+
+.dialog-content {
+  min-height: 200px;
+}
+
+.field-picker {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.field-picker input {
+  flex: 1;
+  min-width: 0;
+}
+
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.agent-publish-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  width: 100%;
+}
+
+.auth-scope-row,
+.auth-rule-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.auth-scope-body {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.auth-scope-switch {
+  margin-bottom: 8px;
+}
