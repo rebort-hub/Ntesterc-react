@@ -1,0 +1,24 @@
+[
+  {
+    "name": "mcp-time",
+    "type": "sse",
+    "abstract": "This service can provide the current time based on a specified timezone. It can also determine the user's location through their IP address, and then provide the accurate time based on the timezone of that location.",
+    "category": "开发者工具",
+    "config": "{\n  \"mcpServers\": {\n    \"mcp-time\": {\n      \"url\": \"https://mcp.higress.ai/mcp-time/cmih1nyxj00709d01yipq8mww/sse\"\n    }\n  }\n}",
+    "tools": "",
+    "cover": "",
+    "status": "0",
+    "description": ""
+  },
+  {
+    "name": "playwright-test",
+    "type": "sse",
+    "abstract": "Playwright Test MCP Server — 浏览器探索、页面快照、测试计划与脚本生成。需在服务器安装 Node.js 与 @playwright/test。",
+    "category": "浏览器自动化",
+    "config": "{\n  \"mcpServers\": {\n    \"playwright-test\": {\n      \"url\": \"http://localhost:8931/mcp\",\n      \"timeoutSeconds\": 60\n    }\n  }\n}",
+    "tools": "",
+    "cover": "",
+    "status": "0",
+    "description": "UI 测试编排默认绑定的 Playwright MCP；本地开发可改为 SSE 连接 localhost:8931。"
+  }
+]

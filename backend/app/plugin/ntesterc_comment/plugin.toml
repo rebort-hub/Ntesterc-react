@@ -1,0 +1,6 @@
+name = "comment"
+title = "平台评论"
+version = "1.0.0"
+description = "平台级通用评论模块，支持任意业务实体挂载评论、回复与附件。"
+optional = true
+tags = ["comment", "collaboration", "platform"]

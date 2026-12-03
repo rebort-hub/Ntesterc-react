@@ -1,0 +1,6 @@
+name = "uitest"
+title = "UI自动化"
+version = "1.0.0"
+description = "Web UI 自动化：用例管理、Chrome 插件录制、本地 Agent 执行与测试报告。"
+optional = true
+tags = ["ui", "automation", "playwright", "browser", "recorder"]

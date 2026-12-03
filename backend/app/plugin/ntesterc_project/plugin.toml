@@ -1,0 +1,6 @@
+name = "project"
+title = "项目管理"
+version = "1.0.0"
+description = "项目需求、迭代、任务、版本、缺陷与测试管理。"
+optional = true
+tags = ["project", "requirement", "test"]

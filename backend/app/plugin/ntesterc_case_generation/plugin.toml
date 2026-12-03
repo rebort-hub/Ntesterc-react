@@ -1,0 +1,6 @@
+name = "case_generation"
+title = "用例生成"
+version = "1.0.0"
+description = "基于需求文档与企业模板，AI 生成标准测试用例并审核采纳。"
+optional = true
+tags = ["case-generation", "ai", "test-case"]

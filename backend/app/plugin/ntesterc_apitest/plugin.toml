@@ -1,0 +1,6 @@
+name = "apitest"
+title = "接口自动化"
+version = "1.0.0"
+description = "接口看板、接口中心、环境、用例、场景与执行等接口自动化能力。"
+optional = true
+tags = ["api", "automation", "test"]

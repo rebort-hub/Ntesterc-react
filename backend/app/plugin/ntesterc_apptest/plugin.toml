@@ -1,0 +1,6 @@
+name = "apptest"
+title = "APP自动化"
+version = "1.0.0"
+description = "Android/iOS/HarmonyOS 设备管理、用例、执行、Monkey、性能与报告等 APP 自动化能力。"
+optional = true
+tags = ["app", "automation", "mobile", "adb", "wda", "hdc"]
