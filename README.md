@@ -1,7 +1,35 @@
+<div align="center">
+     <p align="center">
+          <img src="frontend/public/logo.ico" width="150" height="150" alt="logo" />
+     </p>
+     <h1>Ntesterc <sup style="background-color: #28a745; color: white; padding: 2px 6px; border-radius: 3px; font-size: 0.4em; vertical-align: super; margin-left: 5px;">v1.0.0</sup></h1>
+     <h3>🚀 开箱即用，高效，纯洁，完整RBAC，5 分钟搭建</h3>
+     <p>基于 <b>FastAPI + React19 + TypeScript</b> 的全栈平台，一站式交付，简单高效，开箱即用</p>
+     <p align="center">
+          <a href="https://github.com/rebort-hub/Ntesterc-react" target="_blank">
+				<img src="https://img.shields.io/github/stars/rebort-hub/Ntesterc-react?style=social" alt="GitHub Stars">
+		  </a>
+          <a href="https://github.com/rebort-hub/Ntesterc-react/forks" target="_blank">
+               <img src="https://img.shields.io/github/forks/Ntesterc-react/Ntesterc-react?style=social" alt="GitHub Forks">
+          </a>
+          <br>
+          <a href="https://github.com/rebort-hub/Ntesterc-react/blob/master/LICENSE" target="_blank">
+               <img src="https://img.shields.io/badge/License-MIT-orange" alt="License">
+          </a>
+          <img src="https://img.shields.io/badge/Python-≥3.10-blue">
+          <img src="https://img.shields.io/badge/NodeJS-≥20.0-blue">
+          <img src="https://img.shields.io/badge/MySQL-≥8.0-blue">
+          <img src="https://img.shields.io/badge/Redis-≥7.0-blue">
+     </p>
+
+
 ## 📘 项目介绍
 
 **高度模块化、技术先进的企业级平台**，项目采用 **前后端分离架构**，融合 Python 后端框架 `FastAPI` 和前端主流框架 `React19` 实现多端统一开发，提供了一站式开箱即用的开发体验。
 
+## 🍪 Vue3版本
+
+https://github.com/rebort-hub/Ntesterc-vue3
 
 ## 🎯 核心优势
 
@@ -11,7 +39,6 @@
 | ⚡ **高性能异步** | 利用 FastAPI 异步特性和 Redis 缓存优化响应速度 |
 | 🔐 **安全可靠** | JWT + OAuth2 认证机制，RBAC 权限控制模型 |
 | 🧱 **模块化设计** | 高度解耦的系统架构，便于扩展和维护 |
-| 🌐 **全栈支持** | Web端 + 移动端(H5) + 后端一体化解决方案 |
 | 🚀 **快速部署** | Docker 一键部署，支持生产环境快速上线 |
 | 📖 **完善文档** | 详细的开发文档和教程，降低学习成本 |
 | 🤖 **智能体框架** | 基于Agno的开发智能体 |
