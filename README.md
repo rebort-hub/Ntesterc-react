@@ -67,13 +67,6 @@ https://github.com/rebort-hub/Ntesterc-vue3
 Ntesterc-react
 ├─ backend               # 后端工程 (FastAPI + Python)
 ├─ frontend              # 前端工程目录
-├─ docker                # Docker 配置
-│   ├── backend          # 后端 Dockerfile
-│   ├── nginx            # Nginx 配置和静态文件
-│   ├── mysql            # MySQL 数据目录
-│   └── redis            # Redis 数据目录
-├─ deploy.sh             # 一键部署脚本 (Linux)
-├─ deploy.bat            # 一键启动脚本 (Windows)
 └─ README.md             # 中文文档
 ```
 
@@ -86,13 +79,65 @@ Ntesterc-react
 | **ORM** | SQLAlchemy 2.0 | 强大的 ORM 库 |
 | **定时任务** | APScheduler | 轻松实现定时任务 |
 | **权限认证** | PyJWT | 实现 JWT 认证 |
-| **前端框架** | React / Vite / Pinia / TypeScript | 快速开发 React 应用 |
-| **Web UI** | ElementPlus | 企业级 UI 组件库 |
+| **前端框架** | React / Vite  / TypeScript | 快速开发 React 应用 |
+| **Web UI** | Radix-UI | 企业级 UI 组件库 |
 | **数据库** | MySQL / PostgreSQL / Sqlite | 关系型和文档型数据库支持 |
 | **缓存** | Redis | 高性能缓存数据库 |
 | **文档** | Swagger / Redoc | 自动生成 API 文档 |
-| **部署** | Docker / Nginx / Docker Compose | 容器化部署方案 |
 | **智能体框架** | Agno | 基于Agno的智能体框架 |
+
+## 前端技术栈
+
+- 前端框架: React19 + Typescript
+- 构建工具: [Vite](https://vite.dev/)
+- UI组件库：[Ntestercui](https://github.com/ntestercui)(基于Radix-UI和tailwindcss v4)
+- 状态管理: [Zustand](https://github.com/pmndrs/zustand)
+- 路由: [React Router(v7)](https://reactrouter.com/)
+- 国际化: [react-i18next](https://react.i18next.com/)
+- 表单处理: [react-hook-form](https://react-hook-form.com/)
+- 图表：[reaviz](https://github.com/reaviz/reaviz)
+- 代码质量: Eslint + Prettier + Husky
+
+## 环境文件
+
+| 文件 | 用途 |
+|------|------|
+| `.env` | 公共默认 + 本地开发；云服务器 / 常规 Web 构建也会读到 |
+| `.env.desktop` | **仅**桌面客户端构建（`--mode desktop`）时叠加，覆盖同名变量 |
+
+Vite 规则：先读 `.env`，再读 `.env.[mode]`，后者覆盖前者。  
+因此：
+
+- 云部署：`pnpm build`（mode=`production`）→ 用 `.env`（及若存在的 `.env.production`）
+- 桌面客户端：`pnpm build:desktop`（mode=`desktop`）→ `.env` + **`.env.desktop` 覆盖**（如 `VITE_BASE_URL=/web/`）
+
+两条命令互不抢配置；产物都写到 `dist/`，**最后一次构建会覆盖 dist**，云包与桌面包需分开构建、分开取用。
+
+## 快速开始
+
+1. 安装依赖
+
+```bash
+pnpm install
+```
+
+2. 本地开发
+
+```bash
+pnpm run dev
+```
+
+3. 构建
+
+```bash
+# 云服务器 / 常规 Web 部署
+pnpm run build
+
+# Electron 桌面客户端（base=/web/，见 .env.desktop）
+pnpm run build:desktop
+```
+
+桌面一键打包（含前端 desktop 构建）见仓库 `electron/scripts/build-win.bat` 或 `electron/DESKTOP.md`。
 
 
 ## 📌 内置功能模块
@@ -101,7 +146,6 @@ Ntesterc-react
 |------|------|------|
 | 📊 **首页 ** | Token使用统计 | Toekn使用趋势统计 |
 | ⚙️ **系统管理** | 用户、角色、菜单、部门、岗位、字典、配置、公告 | 核心系统管理功能 |
-| 👀 **监控管理** | 在线用户、服务器监控、缓存监控 | 系统运行状态监控 |
 | 📋 **任务管理** | 定时任务 | 异步任务调度管理 |
 | 📝 **日志管理** | 操作日志 | 用户行为审计 |
 | 📁 **文件管理** | 文件存储 | 统一文件管理 |
@@ -144,17 +188,6 @@ uv sync
 uv run main.py run
 ```
 
-### 前端启动
-
-#### Web前端 (React19)
-
-```bash
-cd frontend/web
-pnpm install
-pnpm run dev
-# 构建生产版本
-pnpm run build
-```
 
 ### 启动后访问
 
