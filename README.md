@@ -64,7 +64,7 @@ https://github.com/rebort-hub/Ntesterc-vue3
 
 ```sh
 Ntesterc-react
-├─ backend               # 后端工程 (FastAPI + Python)
+├─ ntesterc-backend               # 后端工程 (FastAPI + Python)
 ├─ frontend              # 前端工程目录
 └─ README.md             # 中文文档
 ```
@@ -76,7 +76,7 @@ Ntesterc-react
 |------|----------|------|
 | **后端框架** | FastAPI / Uvicorn / Pydantic 2.0 / Alembic | 现代、高性能的异步框架，强制类型约束，数据迁移 |
 | **ORM** | SQLAlchemy 2.0 | 强大的 ORM 库 |
-| **定时任务** | APScheduler | 轻松实现定时任务 |
+| **定时任务** | APScheduler&Celery | 轻松实现定时任务 |
 | **权限认证** | PyJWT | 实现 JWT 认证 |
 | **前端框架** | React / Vite  / TypeScript | 快速开发 React 应用 |
 | **Web UI** | Radix-UI | 企业级 UI 组件库 |
@@ -136,7 +136,6 @@ pnpm run build
 pnpm run build:desktop
 ```
 
-桌面一键打包（含前端 desktop 构建）见仓库 `electron/scripts/build-win.bat` 或 `electron/DESKTOP.md`。
 
 
 ## 📌 内置功能模块
@@ -158,7 +157,7 @@ pnpm run build:desktop
 | 后端 | FastAPI | 0.109+ |
 | 前端 | Node.js | ≥ 20.0 |
 | 前端 | React19 | 3.3+ |
-| 数据库 | MySQL / PostgreSQL / SQLite | 见 `backend/env` 配置 |
+| 数据库 | MySQL / PostgreSQL / SQLite | 见 `ntesterc-backend/env` 配置 |
 | 缓存 | Redis | 建议 6.x / 7.x（与 `.env` 一致） |
 
 ### 获取代码
@@ -168,21 +167,21 @@ pnpm run build:desktop
 git clone 
 ```
 
-> **后端注意**：克隆后复制 `backend/env/.env.example` 为 `backend/env/.env`，按实际情况修改数据库、Redis 等连接信息。
+> **后端注意**：克隆后复制 `ntesterc-backend/env/.env.example` 为 `ntesterc-backend/env/.env`，按实际情况修改数据库、Redis 等连接信息。
 
 > **前端注意**：克隆后复制 `frontend/.env.example` 为 `frontend/.env`，按实际情况修改接口地址等。
 
 ### 后端启动
 
-#### 使用 uv（推荐，与 `backend/pyproject.toml` 一致）
+#### 使用 uv（推荐，与 `ntesterc-backend/pyproject.toml` 一致）
 
 ```bash
-cd backend
+cd ntesterc-backend
 python -m venv .venv
 # Windows: .venv\Scripts\activate
 # macOS/Linux: source .venv/bin/activate
 uv sync
-# 启动：请先保证已创建空数据库、Redis 已启动且与 backend/env/.env 一致
+# 启动：请先保证已创建空数据库、Redis 已启动且与 ntesterc-backend/env/.env 一致
 # 首次启动会自动初始化表与基础数据，无需先执行 upgrade
 uv run main.py run
 ```
@@ -190,7 +189,7 @@ uv run main.py run
 
 ### 启动后访问
 
-与 **`backend/env/.env.example` / `frontend/.env.example`** 对齐时：
+与 **`ntesterc-backend/env/.env.example` / `frontend/.env.example`** 对齐时：
 
 | 服务 | 地址（示例） |
 |------|----------------|
@@ -202,13 +201,13 @@ uv run main.py run
 ### 常见问题
 
 #### Q：如何添加新功能模块？
-A：按照二次开发步骤，在 `backend/app/plugin/` 目录下创建新的模块目录，编写相关代码即可。
+A：按照二次开发步骤，在 `ntesterc-backend/app/ntesterc_plugin/` 目录下创建新的模块目录，编写相关代码即可。详见 `ntesterc-backend/docs/PLUGIN_ARCHITECTURE.md`。
 
 #### Q：如何配置数据库？
-A：在 `backend/env/.env` 文件中配置数据库连接信息。
+A：在 `ntesterc-backend/env/.env` 文件中配置数据库连接信息。
 
 #### Q：如何配置Redis？
-A：在 `backend/env/.env` 文件中配置Redis连接信息。
+A：在 `ntesterc-backend/env/.env` 文件中配置Redis连接信息。
 
 #### Q：如何生成数据库迁移文件？
 A：使用 `uv run main.py revision` 命令生成迁移文件。
@@ -224,6 +223,3 @@ A：**一般不需要**。首次启动后端会自动完成库表与初始数据
 
 #### Q：如何构建前端生产版本？
 A：使用 `pnpm run build` 命令构建前端生产版本。
-
-#### Q：如何部署到生产环境？
-A：使用 `./deploy.sh` 脚本一键部署到生产环境。

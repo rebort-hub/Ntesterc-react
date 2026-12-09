@@ -6,19 +6,19 @@ __pycache__
 .DS_Store
 .git
 
-backend/__pycache__
-backend/.vscode
-backend/.idea
-backend/.DS_Store
-backend/venv
-backend/.venv
-backend/.mypy_cache
-backend/.pytest_cache
-backend/logs
-backend/alembic/versions/*
-backend/*.db
-backend/.ruff_cache
-backend/.ruff.toml
+ntesterc-backend/__pycache__
+ntesterc-backend/.vscode
+ntesterc-backend/.idea
+ntesterc-backend/.DS_Store
+ntesterc-backend/venv
+ntesterc-backend/.venv
+ntesterc-backend/.mypy_cache
+ntesterc-backend/.pytest_cache
+ntesterc-backend/logs
+ntesterc-backend/alembic/versions/*
+ntesterc-backend/*.db
+ntesterc-backend/.ruff_cache
+ntesterc-backend/.ruff.toml
 
 frontend/__pycache__
 frontend/.vscode
@@ -35,8 +35,8 @@ devops/nginx/fastdocs/dist
 devops/nginx/frontend/dist
 devops/nginx/ssl
 
-# 本地配置覆盖文件（不提交到版本控制）
-backend/env/.env
+
+ntesterc-backend/env/.env
 docker/.env
 docker/nginx/ssl/*
 !docker/nginx/ssl/.gitkeep
