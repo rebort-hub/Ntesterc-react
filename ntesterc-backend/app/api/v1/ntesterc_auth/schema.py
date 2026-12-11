@@ -5,7 +5,7 @@
 对应承担相应法责任，最终解释权归作者所有。咨询微信：Benicen 线上体验完整版源码交付个人授权无限制：666￥'''
 from datetime import datetime
 from pydantic import BaseModel, ConfigDict, Field, model_validator
-from sqlalchemy.ext.asyncio import AsyncSessio
+from sqlalchemy.ext.asyncio import AsyncSession
 from app.api.v1.ntesterc_system.user.model import UserModel
 
 
